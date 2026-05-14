@@ -92,3 +92,31 @@ Action Text sanitization was verified manually by inserting:
 into the Trix editor.
 
 After saving the treatment, no JavaScript executed and the script tag was removed from the rendered HTML.
+
+
+## Autentication
+The application now requires authentication using Devise.
+
+## Seeded Users
+
+Admin:
+  first_name: "Admin",
+  last_name: "User",
+  email: "admin@vetclinic.com",
+  password: "password123",
+  role: :admin
+
+Vet:
+  first_name: "Vet",
+  last_name: "User",
+  email: "vet@vetclinic.com",
+  password: "password123",
+  role: :vet
+
+
+Owner:
+  first_name: "Owner",
+  last_name: "User",
+  email: "owner@vetclinic.com",
+  password: "password123",
+  role: :owner
